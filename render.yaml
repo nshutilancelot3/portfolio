@@ -1,10 +1,15 @@
-# Render Blueprint: deploys this repo as a free static site.
+# Render Blueprint: deploys this repo as a Node.js static file server
 services:
   - type: web
     name: nshuti-portfolio
-    runtime: static
-    buildCommand: echo "No build step"
-    staticPublishPath: .
+    runtime: node
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
     autoDeploy: true
     headers:
       - path: /*
