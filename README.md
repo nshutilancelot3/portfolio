@@ -4,6 +4,8 @@ Personal portfolio of Nshuti Lancelot, a software engineering student and full-s
 
 **Live:** https://nshutilancelot3.github.io/portfolio/
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/nshutilancelot3/portfolio)
+
 Plain HTML, CSS and JavaScript with no build step and no dependencies.
 
 ## Features
@@ -26,3 +28,7 @@ python3 -m http.server 8000
 ## Deploy
 
 Every push to `main` is copied to the `gh-pages` branch by `.github/workflows/pages.yml`, and GitHub Pages serves that branch.
+
+### Render
+
+`render.yaml` is a Render Blueprint for a free static site with no build step. Click the **Deploy to Render** button above, or in Render choose **New → Blueprint** and pick this repo. Render then redeploys on every push to `main`.
