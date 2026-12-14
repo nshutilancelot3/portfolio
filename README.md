@@ -2,7 +2,7 @@
 
 Personal portfolio of Nshuti Lancelot, a software engineering student and full-stack developer in Kigali, Rwanda.
 
-**Live:** https://nshutilancelot3.github.io/nshuti-portfolio/
+**Live:** https://nshutilancelot3.github.io/portfolio/
 
 Plain HTML, CSS and JavaScript with no build step and no dependencies.
 
