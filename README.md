@@ -2,7 +2,7 @@
 
 Personal portfolio of Nshuti Lancelot, a software engineering student and full-stack developer in Kigali, Rwanda.
 
-**Live:** https://nshutilancelot3.github.io/portfolio/
+**Live:** https://portfolio.lancewreal.tech/
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/nshutilancelot3/portfolio)
 
@@ -27,7 +27,7 @@ python3 -m http.server 8000
 
 ## Deploy
 
-Every push to `main` is copied to the `gh-pages` branch by `.github/workflows/pages.yml`, and GitHub Pages serves that branch.
+Every push to `main` is copied to the `gh-pages` branch by `.github/workflows/pages.yml`, and GitHub Pages serves that branch at the custom domain in `CNAME` (`portfolio.lancewreal.tech`). DNS: a `CNAME` record for `portfolio` pointing to `nshutilancelot3.github.io`.
 
 ### Render
 
