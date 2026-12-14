@@ -25,5 +25,4 @@ python3 -m http.server 8000
 
 ## Deploy
 
-Every push to `main` deploys to GitHub Pages through `.github/workflows/pages.yml`.
-In the repo settings, set **Pages → Source** to **GitHub Actions** once.
+Every push to `main` is copied to the `gh-pages` branch by `.github/workflows/pages.yml`, and GitHub Pages serves that branch.
